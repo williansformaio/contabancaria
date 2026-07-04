@@ -1,0 +1,168 @@
+/* Configurações gerais */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Todas as páginas */
+#home,
+#pagina2,
+#pagina3,
+#pagina4{
+    width: 380px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* ---------- HOME ---------- */
+
+#home h2{
+    font-size: 38px;
+    font-weight: bold;
+    color: #0b5ed7;
+    margin-bottom: 35px;
+}
+
+#home input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#btnLogin{
+    width: 45%;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    background-color: #0b5ed7;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#btnLogin:hover{
+    background-color: #084298;
+}
+
+/* ---------- PÁGINA 2 ---------- */
+
+#pagina2 h2{
+    color: #0b5ed7;
+    margin-bottom: 15px;
+}
+
+#saldo{
+    font-size: 32px;
+    font-weight: bold;
+    color: green;
+    margin-bottom: 25px;
+}
+
+#opcoes{
+    margin-top: 20px;
+}
+
+#opcoes button{
+    width: 120px;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0b5ed7;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#opcoes button:hover{
+    background-color: #084298;
+}
+
+#btnVoltar2{
+    margin-top: 20px;
+}
+
+/* ---------- PÁGINA 3 E 4 ---------- */
+
+#pagina3 h2,
+#pagina4 h2{
+    color: #0b5ed7;
+    margin-bottom: 20px;
+}
+
+#pagina3 input,
+#pagina4 input{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+#btnEnviarSaque,
+#btnEnviarDeposito{
+    width: 45%;
+    padding: 10px;
+    border: none;
+    border-radius: 25px;
+    background-color: green;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#btnEnviarSaque:hover,
+#btnEnviarDeposito:hover{
+    background-color: darkgreen;
+}
+
+#mensagemSaque,
+#mensagemDeposito{
+    margin-top: 20px;
+    color: green;
+    font-weight: bold;
+}
+
+#btnVoltar3,
+#btnVoltar4{
+    margin-top: 20px;
+}
+
+/* Botões Voltar */
+
+#btnVoltar2,
+#btnVoltar3,
+#btnVoltar4{
+    width: 35%;
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+    background-color: #6c757d;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#btnVoltar2:hover,
+#btnVoltar3:hover,
+#btnVoltar4:hover{
+    background-color: #495057;
+}

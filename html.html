@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = 'stylesheet' href="style.css">
+    <title>Banco Dev</title>
+</head>
+<body>
+
+    <!-- Página Inicial -->
+    <div id="home">
+        <h2>Banco Dev</h2>
+
+        <input type="text" id="nome" placeholder="Digite seu nome">
+        <br><br>
+
+        <input type="text" id="cpf" placeholder="Digite seu CPF">
+        <br><br>
+
+        <button id="btnLogin">Login</button>
+    </div>
+
+    <!-- Página 2 -->
+    <div id="pagina2" style="display: none;">
+
+        <h2>Saldo</h2>
+
+        <p id="saldo">R$ 0,00</p>
+
+        <!-- Opções -->
+        <div id="opcoes">
+            <h2>Opções</h2>
+
+            <button id="btnSacar">Sacar</button>
+            <button id="btnDepositar">Depositar</button>
+        </div>
+        <button id="btnVoltar2">Voltar</button>
+    </div>
+        <!-- Página 3 -->
+    <div id="pagina3" style="display: none;">
+
+        <h2>Qual o valor a sacar?</h2>
+
+        <input type="number" id="valorSaque" step="0.01">
+        <br><br>
+
+        <button id="btnEnviarSaque">Enviar</button>
+
+        <div id="mensagemSaque" style="display:none">
+            <p>Saque concluído.</p>
+        </div>
+       <button id="btnVoltar3">Voltar</button> 
+
+    </div>
+
+    <!-- Página 4 -->
+    <div id="pagina4" style="display: none;">
+
+        <h2>Insira o valor</h2>
+
+        <input type="number" id="valorDeposito" step="0.01">
+        <br><br>
+
+        <button id="btnEnviarDeposito">Enviar</button>
+
+        <div id="mensagemDeposito" style=" display:none;">
+            <p>Depósito enviado com sucesso.</p>
+        </div>   
+        <button id="btnVoltar4">Voltar</button> 
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
